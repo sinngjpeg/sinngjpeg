@@ -1,4 +1,4 @@
-# Ingrid Silva 💜
+# Ingrid Silva 
 
 Hi there! I'm a **Full Stack Developer** with 6+ years of development experience and 14+ years in tech overall. I started in infrastructure and IT support, evolved into **Android native development** at companies like **C6 Bank** and **Accenture**, and since 2022 I work as a **full stack developer** building web and mobile solutions.
 
