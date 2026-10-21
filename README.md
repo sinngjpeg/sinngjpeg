@@ -22,7 +22,7 @@ Currently diving deeper into **backend development**, **systems architecture**, 
 
 - Portuguese (Native)
 - English (Intermediate)
-- Spanish (Basic)
+- Spanish (Intermediate)
 
 🎓 **Education:**
 
