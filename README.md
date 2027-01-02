@@ -8,6 +8,7 @@ I care about **accessibility**, **usability** and **clean architecture**, becaus
 
 📍 São Paulo, Brazil
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff2d8a?style=for-the-badge)](https://sinngjpeg.github.io/portifolio/?lang=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ff2d8a?style=for-the-badge)](https://www.linkedin.com/in/ingridsilva95/)
 [![Medium](https://img.shields.io/badge/Medium-ff2d8a?style=for-the-badge)](https://medium.com/@sinngtec)
 [![Email](https://img.shields.io/badge/Email-ff2d8a?style=for-the-badge)](mailto:sinngtec@gmail.com)
