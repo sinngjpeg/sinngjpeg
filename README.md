@@ -18,6 +18,7 @@ I care about **accessibility**, **usability** and **clean architecture**, becaus
 | Project | What it is |
 | --- | --- |
 | [**FunSpy**](https://funspy.com.br) | Interactive spy party game that I designed and built, for web and Android |
+| [**Beatriz Viana**](https://psicobeatrizviana.com.br/) | Landing page for a psychologist and neuropsychologist |
 | [**Nova Yoga**](https://novayoga.com.br/) | Responsive website for a yoga studio |
 | [**Becker Tecnologia**](https://beckertecnologia.com.br/) | Website for a technology and digital solutions company |
 
